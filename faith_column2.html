@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="article">
+<meta property="og:title" content="싹이 자랄수록, 잡초도 자란다">
+<meta property="og:description" content="잡초가 보인다면, 자라고 있는 것이다. 무언가 꺾인다면, 더 깊이 자라고 있는 것이다.">
+<meta property="og:image" content="https://dogseller55.github.io/faith_column/thumbnail2.png">
+<meta property="og:url" content="https://dogseller55.github.io/faith_column/faith_column2.html">
+<meta property="og:locale" content="ko_KR">
+<title>싹이 자랄수록, 잡초도 자란다</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background-color: #FAF8F2;
+    color: #1E1810;
+    font-family: 'Noto Serif KR', Georgia, serif;
+    font-size: 17px;
+    line-height: 2.0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 60px 32px 100px;
+  }
+
+  .header {
+    border-top: 3px solid #8B6914;
+    padding-top: 36px;
+    margin-bottom: 48px;
+  }
+
+  .header-label {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    color: #8B6914;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #1E1810;
+    margin-bottom: 16px;
+    word-break: keep-all;
+  }
+
+  .subtitle {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 14px;
+    font-weight: 300;
+    color: #7A6A50;
+    border-top: 1px solid #D9CEB4;
+    padding-top: 14px;
+    margin-top: 14px;
+  }
+
+  p {
+    margin-bottom: 1.6em;
+    word-break: keep-all;
+    color: #2A2017;
+  }
+
+  p:first-of-type::first-letter {
+    font-size: 64px;
+    font-weight: 600;
+    float: left;
+    line-height: 0.78;
+    margin: 6px 10px 0 0;
+    color: #8B6914;
+  }
+
+  .divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 40px 0;
+    color: #C5A96A;
+    font-size: 13px;
+    letter-spacing: 0.3em;
+  }
+  .divider::before, .divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #D9CEB4;
+  }
+
+  .pull-quote {
+    margin: 40px 0;
+    padding: 28px 32px;
+    border-left: 3px solid #8B6914;
+    background: #F5EDD8;
+    border-radius: 0 6px 6px 0;
+  }
+  .pull-quote p {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.75;
+    color: #4A350D;
+    margin-bottom: 0;
+    font-style: italic;
+  }
+  .pull-quote p::first-letter { all: unset; }
+  .pull-quote .source {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #9A856A;
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-style: normal;
+  }
+  .pull-quote .source::first-letter { all: unset; }
+
+  .bible-ref {
+    margin: 32px 0;
+    padding: 20px 28px;
+    border: 1px solid #D9CEB4;
+    border-radius: 6px;
+    background: #FDFAF4;
+  }
+  .bible-ref p {
+    font-size: 15px;
+    font-style: italic;
+    color: #4A350D;
+    margin-bottom: 0;
+    line-height: 1.9;
+  }
+  .bible-ref p::first-letter { all: unset; }
+  .bible-ref .ref-label {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    color: #8B6914;
+    letter-spacing: 0.1em;
+    margin-bottom: 8px;
+    margin-bottom: 8px;
+    font-style: normal;
+    display: block;
+  }
+
+  .img-block {
+    margin: 40px 0;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .img-placeholder {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .img-field {
+    background: linear-gradient(135deg, #2D5A1B 0%, #4A8A2C 40%, #6AAD45 70%, #3D7520 100%);
+  }
+  .img-faith {
+    background: linear-gradient(135deg, #3D2E0A 0%, #6B4E18 40%, #8B6914 70%, #4A350D 100%);
+  }
+
+  .img-icon { font-size: 34px; opacity: 0.75; }
+  .img-caption-text {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 12px;
+    color: rgba(255,255,255,0.72);
+    letter-spacing: 0.08em;
+  }
+
+  .caption-text {
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 12px;
+    color: #9A856A;
+    text-align: center;
+    margin-top: -28px;
+    margin-bottom: 36px;
+    font-weight: 300;
+    letter-spacing: 0.03em;
+  }
+
+  .hl {
+    background: linear-gradient(180deg, transparent 55%, #F5D78E 55%);
+    padding: 0 2px;
+  }
+
+  .closing {
+    margin-top: 52px;
+    padding-top: 28px;
+    border-top: 1px solid #D9CEB4;
+  }
+
+  .closing-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .closing-line {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #4A350D;
+    font-style: italic;
+    padding-left: 18px;
+    border-left: 2px solid #C5A96A;
+    line-height: 1.8;
+  }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 26px; }
+    .page { padding: 40px 20px 80px; }
+    p:first-of-type::first-letter { font-size: 52px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <div class="header-label">신앙 칼럼</div>
+    <h1>싹이 자랄수록, 잡초도 자란다</h1>
+    <div class="subtitle">자라는 한, 싸움은 계속되어야 한다</div>
+  </div>
+
+  <p>당진 수양관에 감자밭 작업을 하러 갔다. 심어놓은 감자 위에 덮인 비닐에 구멍을 내고, 자라나온 순 주변의 잡초를 뽑아내는 일이었다. 열 명이 달려붙어 하루 만에 끝내야 했기에, 쉴 틈도 없이 허리를 굽혔다 폈다를 수백 번 반복했다. 땀이 등줄기를 타고 흘러내렸고, 봄 햇살은 생각보다 따가웠다. 흙냄새가 코끝을 간질이는 그 밭 한가운데서, 무릎이 뻐근해질 무렵, 문득 이상한 점 하나가 눈에 들어왔다.</p>
+
+  <p><span class="hl">싹이 크게 자란 감자일수록, 그 주변에 잡초가 훨씬 더 많았다.</span></p>
+
+  <p>처음엔 그러려니 하고 지나쳤다. 그런데 계속 손을 움직이다 보니 자꾸 마음에 걸렸다. 싹이 막 올라온 어린 것들 주변엔 잡초가 드문드문했다. 그런데 제법 키가 자란 것들 곁엔 어느새 잡초들이 빼곡하게, 마치 오래전부터 그 자리가 제 것이었다는 듯 뻔뻔하게 들어차 있었다. 더 잘 자랐는데, 오히려 더 복잡해진 것이었다.</p>
+
+  <p>그 순간, 나의 신앙의 여정이 조용히 겹쳐 보였다.</p>
+
+  <div class="img-block">
+    <div class="img-placeholder img-field">
+      <div class="img-icon">🌱</div>
+      <div class="img-caption-text">당진 수양관 감자밭</div>
+    </div>
+  </div>
+  <div class="caption-text">싹이 자랄수록, 곁에 잡초도 함께 자란다</div>
+
+  <p>믿음이 깊어질수록, 이상하게도 내 안의 부족한 모습들이 더 선명하게 보이기 시작한다. 교만함, 이기심, 쉽게 흔들리는 마음, 하나님보다 나를 먼저 내세우려는 욕심…. 오래 믿어온 사람일수록 오히려 "나는 아직도 이 모양인가" 하는 탄식이 가슴 깊은 곳에서 천천히, 그러나 묵직하게 올라오는 경험 — 신앙생활을 해온 분이라면 한 번쯤 느껴봤을 것이다.</p>
+
+  <p>그런데 이것이 퇴보일까? 결코 그렇지 않다.</p>
+
+  <div class="divider">✦</div>
+
+  <div class="bible-ref">
+    <span class="ref-label">마태복음 13장 — 가라지 비유</span>
+    <p>사실 이 땅의 밭에서 알곡과 가라지가 함께 자란다는 것은, 예수님께서 직접 말씀하신 진리다. 종들이 가라지를 당장 뽑아버리겠다고 나서자, 주인은 조용히 손을 저으며 말렸다. "가만 두라. 가라지를 뽑다가 알곡까지 뽑을까 염려하노라."</p>
+  </div>
+
+  <p>이 비유는 세상과 교회에 관한 말씀이기도 하지만, 동시에 우리 각 사람의 내면에 대한 이야기이기도 하다. 우리 안에는 하나님께서 심으신 생명의 씨앗과, 여전히 뿌리 깊은 죄의 본성이 함께 자라고 있다. 알곡이 자라는 바로 그 땅에서 가라지도 함께 자란다. 이것이 이 땅에서의 신앙의 날것 그대로의 현실이다.</p>
+
+  <div class="pull-quote">
+    <p>하나님의 거룩한 빛 앞에 더 가까이 나아갈수록, 우리는 우리 자신의 어두운 그늘을 더욱 뚜렷하게 보게 된다. 햇빛이 강할수록 그림자가 더 짙고 선명하게 드리우는 것과 같은 이치다.</p>
+    <p class="source">— 존 칼빈(John Calvin)</p>
+  </div>
+
+  <p>죄가 더 잘 보인다는 것은, 그만큼 하나님의 빛 가까이에 서 있다는 뜻이다.</p>
+
+  <div class="divider">✦</div>
+
+  <p>감자밭은 또 하나의 교훈을 조용히 건네주었다. 감자 싹이 여러 줄기로 올라온 경우, 가장 튼실한 싹 하나만 남기고 나머지는 과감히 꺾어버려야 한다고 했다. 처음엔 손이 선뜻 가지 않았다. 엄연히 살아있는 싹인데, 꺾어도 되는 걸까. 반신반의하며 손가락이 허공에서 머뭇거리다가, 결국 툭, 툭 꺾어버렸다. 그런데 나중에 알게 되었다. 그렇게 해야 남은 줄기로 양분이 온전히 집중되어, 감자 씨알이 더욱 크고 건강하게 자란다는 것을.</p>
+
+  <div class="bible-ref">
+    <span class="ref-label">요한복음 15장 — 포도나무와 가지</span>
+    <p>"무릇 열매를 맺는 가지는 더 열매를 맺게 하려 하여 그것을 깨끗하게 하시느니라."</p>
+  </div>
+
+  <p>하나님은 때로 우리 삶에서 나쁜 것만 쳐내시는 것이 아니다. 그 자체로는 나쁘지 않아 보이는 것들, 심지어 좋아 보이는 것들조차 덜어내실 때가 있다. 관계든, 욕심이든, 오래된 습관이든, 내가 두 손으로 꼭 붙들고 있던 것들을 주님이 조용히, 그러나 단호하게 꺾으실 때, 우리는 그것이 상실처럼 느껴져 당황하고 아파한다. 그러나 그 가지치기는 열매를 빼앗는 것이 아니라, <span class="hl">더 크고 단단한 열매를 예비하시는 손길</span>이다. 주저하다 결국 싹을 꺾어낸 그 손처럼, 하나님의 손길은 때로 단호하지만 언제나 선하다.</p>
+
+  <div class="img-block">
+    <div class="img-placeholder img-faith">
+      <div class="img-icon">🙏</div>
+      <div class="img-caption-text">가지치기, 그리고 더 깊은 성장</div>
+    </div>
+  </div>
+  <div class="caption-text">꺾이는 것이 끝이 아니라, 더 깊은 성장을 향한 손길이다</div>
+
+  <p>그러니 다만 낙심으로 주저앉지 말자. 내 죄된 모습을 발견했다면, 그것을 껴안고 신음하는 것에서 멈추지 말고, 무릎을 꿇는 것으로 나아가야 한다. 삶에서 무언가 꺾이는 아픔을 겪고 있다면, 그것이 끝이 아니라 더 깊은 성장을 향한 주님의 손길임을 신뢰해야 한다. 오늘도 내 안의 잡초를 마주하며 몸부림치는 그 결단 — 다시 말씀 앞에 서고, 다시 기도의 자리로 돌아오고, 다시 공동체 안에서 서로의 손을 붙드는 그 치열하고 소박한 싸움이야말로 신앙의 가장 솔직한 얼굴이다.</p>
+
+  <p>오늘 우리가 감자밭의 잡초를 뽑고 여린 싹을 꺾어주었듯, 주님은 우리 각자의 삶의 밭 곁에서 날마다 조용히, 그러나 결코 쉬지 않고 그 일을 함께하고 계신다.</p>
+
+  <div class="closing">
+    <div class="closing-lines">
+      <div class="closing-line">잡초가 보인다면, 자라고 있는 것이다.</div>
+      <div class="closing-line">무언가 꺾인다면, 더 깊이 자라고 있는 것이다.</div>
+      <div class="closing-line">그리고 자라는 한, 싸움은 계속되어야 한다.</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
